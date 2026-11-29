@@ -192,7 +192,7 @@ $execute {
     auto base = base::get();
 
     static constexpr uintptr_t VTX_START =
-        GEODE_ANDROID64(0xF0A5A1)
+        GEODE_ANDROID64(0x118B1E9)
         GEODE_ANDROID32(0x99B586)
         GEODE_IOS(0x6F914D)
     ;
@@ -208,7 +208,7 @@ $execute {
     }();
 
     static constexpr uintptr_t FRAG_START =
-        GEODE_ANDROID64(0xF06D82)
+        GEODE_ANDROID64(0x1187992)
         GEODE_ANDROID32(0x997D6E)
         GEODE_IOS(0x6F5935)
     ;
